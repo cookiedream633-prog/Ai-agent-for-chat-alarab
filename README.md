@@ -2,16 +2,19 @@
 
 **Owner:** Ali Abdulwali Ali
 
-A responsive, installable multilingual Arabic AI-agent web application with RTL support, offline PWA caching, saved chat history, and a clean mobile interface.
+A responsive, installable website/PWA starter for **Arab AI Agent**.
 
-## Run locally
+## Included
+- Mobile-friendly chat interface
+- Arabic and multilingual language selector UI
+- Example prompt cards
+- PWA manifest and basic offline shell caching
 
-```bash
-python3 -m http.server 8080
-```
+## Important: live AI is not connected yet
+This is a front-end prototype. The chat currently shows a setup message rather than generating AI answers. To make it a real all-purpose assistant, deploy a backend that calls an AI model API and connect the form to that backend. Store API credentials only on the server, never in `index.html`.
 
-Open `http://localhost:8080`.
+## Preview locally
+Open `index.html` in a browser. For PWA install/offline features, host the folder over HTTPS.
 
 ## Publish
-
-The repository deploys automatically to GitHub Pages through `.github/workflows/pages.yml`.
+Upload the contents of this folder to a static host such as Netlify, Vercel, or GitHub Pages. A public website URL and app-store publication are separate steps. This package does not publish itself.

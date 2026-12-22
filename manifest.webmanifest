@@ -1,20 +1,9 @@
 {
   "name": "Arab AI Agent",
   "short_name": "Arab AI",
-  "lang": "ar",
-  "dir": "rtl",
   "start_url": "./",
-  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "icons": [
-    {
-      "src": "./favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ],
-  "description": "المساعد الذكي متعدد اللغات — Owned by Ali Abdulwali Ali"
+  "description": "Your multilingual AI assistant."
 }
