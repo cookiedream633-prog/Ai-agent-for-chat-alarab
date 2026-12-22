@@ -8,5 +8,13 @@
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
   "description": "المساعد الذكي متعدد اللغات — Owned by Ali Abdulwali Ali"
 }
